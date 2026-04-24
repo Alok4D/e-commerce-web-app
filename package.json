@@ -3,9 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev --port 1010 --turbopack",
-    "build": "next build --turbopack",
-    "start": "next start --port 1010",
+    "dev": "node init && next dev --port 1010 --turbopack",
+    "build": "node init && next build --turbopack",
+    "start": "node init && next start --port 1010",
     "check": "npm run lint && npm run build",
     "lcheck": "npm run lint",
     "lint": "eslint"
